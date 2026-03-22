@@ -92,7 +92,6 @@ cd backend
 
 # Install dependencies
 pip install -r requirements.txt
-pip install -r nlp_frammer/requirements.txt
 
 # Configure environment
 cp .env.example .env          # then fill in your API keys
@@ -130,7 +129,7 @@ curl http://localhost:8000/api/etl/status
 
 ```bash
 cd Frontend
-npm install
+npm install(if give error try npm install --force)
 npm run dev
 ```
 
