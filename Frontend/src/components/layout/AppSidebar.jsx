@@ -28,7 +28,7 @@ export function AppSidebar() {
       <SidebarContent>
         <div className="flex items-center justify-center px-4 h-16">
           <img 
-            src="../public/logo.png" 
+            src="../logo.png" 
             alt="Frammer AI" 
             className={`h-7 mt-1.5 transition-all duration-300 object-contain object-left ${
               collapsed ? "max-w-0 opacity-0 mr-0" : "max-w-[150px] opacity-100 mr-7"
