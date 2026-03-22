@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data — CSVs, Parquets, and ChromaDB index are small and committed
+# Only ignore generated chart PNGs (they are regenerated at runtime)
+data/charts/*
+!data/charts/.keep
+
+# dashboard
+dashboard/
+
+# Environment — never commit secrets
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files inside database/ subfolder only
+# (frammer_analytics.duckdb and registry.db in the root ARE committed)
+database/*.db
+
+# OS
+.DS_Store
+Thumbs.db
